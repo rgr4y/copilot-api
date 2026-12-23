@@ -1,5 +1,5 @@
 {
-  "name": "copilot-api",
+  "name": "@robvella/copilot-api",
   "version": "0.8.2",
   "description": "Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!",
   "keywords": [
@@ -16,7 +16,7 @@
   "author": "Erick Christian <erickchristian48@gmail.com>",
   "type": "module",
   "bin": {
-    "copilot-api": "./dist/main.js"
+    "copilot-api": "dist/main.js"
   },
   "files": [
     "dist"
